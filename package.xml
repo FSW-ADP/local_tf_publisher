@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>local_tf_publisher</name>
+  <version>0.0.1</version>
+  <description>local_tf_publisher</description>
+  <maintainer email="test@test.de">test</maintainer>
+  <license>Apache License 2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>nav_msgs</depend>
+
+  <build_depend>rcl</build_depend>
+
+
+  <exec_depend>rcl</exec_depend>
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <build_depend>builtin_interfaces</build_depend>
+  <build_depend>rclc</build_depend>
+  <build_depend>lanelet_map_msgs</build_depend>
+
+  <exec_depend>builtin_interfaces</exec_depend>
+  <exec_depend>rclc</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
